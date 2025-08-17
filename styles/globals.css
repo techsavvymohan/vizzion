@@ -1,0 +1,270 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --background: linear-gradient(135deg, #fefefe 0%, #faf8ff 50%, #fff5f8 100%);
+  --background-solid: #fefefe;
+  --foreground: #2d3748;
+  --card: rgba(255, 255, 255, 0.9);
+  --card-foreground: #2d3748;
+  --popover: rgba(255, 255, 255, 0.95);
+  --popover-foreground: #2d3748;
+  --primary: linear-gradient(135deg, #ff9aa2 0%, #fecaca 50%, #fbbf24 100%);
+  --primary-solid: #ff9aa2;
+  --primary-foreground: #ffffff;
+  --secondary: linear-gradient(135deg, #ffd3a5 0%, #fde68a 100%);
+  --secondary-solid: #ffd3a5;
+  --secondary-foreground: #2d3748;
+  --muted: rgba(247, 250, 252, 0.8);
+  --muted-foreground: #718096;
+  --accent: linear-gradient(135deg, #b794f6 0%, #dda0dd 50%, #fbb6ce 100%);
+  --accent-solid: #b794f6;
+  --accent-foreground: #ffffff;
+  --destructive: #fc8181;
+  --destructive-foreground: #ffffff;
+  --border: rgba(203, 213, 225, 0.3);
+  --input: transparent;
+  --input-background: rgba(247, 250, 252, 0.7);
+  --switch-background: #e2e8f0;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #ff9aa2;
+  --chart-1: #ff9aa2;
+  --chart-2: #ffd3a5;
+  --chart-3: #b794f6;
+  --chart-4: #81e6d9;
+  --chart-5: #fbb6ce;
+  --radius: 1rem;
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --shadow-soft: 0 8px 32px rgba(31, 38, 135, 0.15);
+  --shadow-card: 0 4px 16px rgba(255, 154, 162, 0.1);
+  --gradient-primary: linear-gradient(135deg, #ff9aa2 0%, #fecaca 50%, #fbbf24 100%);
+  --gradient-secondary: linear-gradient(135deg, #ffd3a5 0%, #fde68a 100%);
+  --gradient-accent: linear-gradient(135deg, #b794f6 0%, #dda0dd 50%, #fbb6ce 100%);
+  --sidebar: #fefefe;
+  --sidebar-foreground: #2d3748;
+  --sidebar-primary: #ff9aa2;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f7fafc;
+  --sidebar-accent-foreground: #2d3748;
+  --sidebar-border: rgba(203, 213, 225, 0.5);
+  --sidebar-ring: #ff9aa2;
+}
+
+.dark {
+  --background: linear-gradient(135deg, #0f0f14 0%, #1a1327 50%, #261435 100%);
+  --background-solid: #0f0f14;
+  --foreground: #f8fafc;
+  --card: rgba(30, 30, 46, 0.9);
+  --card-foreground: #f8fafc;
+  --popover: rgba(30, 30, 46, 0.95);
+  --popover-foreground: #f8fafc;
+  --primary: linear-gradient(135deg, #ff6b8a 0%, #ff8fab 50%, #ffb347 100%);
+  --primary-solid: #ff6b8a;
+  --primary-foreground: #ffffff;
+  --secondary: linear-gradient(135deg, #ffa726 0%, #ffcc02 100%);
+  --secondary-solid: #ffa726;
+  --secondary-foreground: #1a1a2e;
+  --muted: rgba(45, 45, 64, 0.8);
+  --muted-foreground: #94a3b8;
+  --accent: linear-gradient(135deg, #8b5cf6 0%, #c084fc 50%, #f3b8ff 100%);
+  --accent-solid: #8b5cf6;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --destructive-foreground: #ffffff;
+  --border: rgba(75, 85, 99, 0.3);
+  --input: transparent;
+  --input-background: rgba(45, 45, 64, 0.7);
+  --switch-background: #374151;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #ff6b8a;
+  --chart-1: #ff6b8a;
+  --chart-2: #ffa726;
+  --chart-3: #8b5cf6;
+  --chart-4: #06b6d4;
+  --chart-5: #f3b8ff;
+  --radius: 1rem;
+  --glass-bg: rgba(30, 30, 46, 0.25);
+  --glass-border: rgba(75, 85, 99, 0.3);
+  --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 4px 16px rgba(255, 107, 138, 0.15);
+  --gradient-primary: linear-gradient(135deg, #ff6b8a 0%, #ff8fab 50%, #ffb347 100%);
+  --gradient-secondary: linear-gradient(135deg, #ffa726 0%, #ffcc02 100%);
+  --gradient-accent: linear-gradient(135deg, #8b5cf6 0%, #c084fc 50%, #f3b8ff 100%);
+  --sidebar: #1a1a2e;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #ff6b8a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2d2d40;
+  --sidebar-accent-foreground: #f8fafc;
+  --sidebar-border: rgba(75, 85, 99, 0.5);
+  --sidebar-ring: #ff6b8a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50 transition-colors duration-300;
+  }
+
+  body {
+    background: var(--background-solid);
+    background-image: var(--background);
+    background-attachment: fixed;
+    @apply text-foreground transition-all duration-500;
+  }
+  
+  html {
+    @apply transition-colors duration-300;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+/* Glass morphism utilities */
+@layer utilities {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 20px rgba(255, 154, 162, 0.3);
+  }
+  to {
+    box-shadow: 0 0 30px rgba(255, 154, 162, 0.6);
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
